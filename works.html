@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <title>作品集</title>
+    <style>
+        a:link, a:visited {
+            background-color: rgb(92, 51, 28);
+            color: rgba(244, 228, 223, 0.863);
+            padding: 25px 35px;
+            text-decoration: none;
+            margin: 15px;
+            border-radius: 8px;
+        }
+         body {
+            text-align: center;
+            background-color: rgb(220, 200, 173);
+        }
+
+        h1{
+            background-color: rgb(154, 115, 77);
+            color: rgb(255, 255, 255);
+            padding: 10px;
+        }
+        h3{
+            background-color: rgb(154, 115, 77);
+            color: rgb(255, 255, 255);
+        }
+        .work-item img {
+    width: 100%;          
+    height: 220px;        
+    object-fit: cover;    
+
+    border-radius: 8px;
+
+    background: rgb(255, 255, 255);
+    padding: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+
+    display: block;
+    margin: 10px auto;
+
+    transition: transform 0.3s;
+}
+
+        .work-item img:hover {
+        transform: scale(1.05);
+        }
+        .work-item {
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+nav {
+    margin-bottom: 30px;
+}
+.work-item {
+    transition: transform 0.3s;
+}
+
+.work-item:hover {
+    transform: translateY(-5px);
+}
+
+.works {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+    </style>
+    
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>我的作品</h1>
+<br><br>
+<nav>
+    <a href="Index.html">首頁</a>
+    <a href="about.html">關於我</a>
+    <a href="works.html">作品集</a>
+</nav>
+
+<main class="container">
+
+    <section class="works">
+        <div class="work-item">
+            <h3>作品一</h3>
+            <img src="胡蝶忍.PNG" alt="忍" title="光影練習">
+            <p>剛看完電影有感而發</p>
+        </div>
+
+        <div class="work-item">
+            <h3>作品二</h3>
+            <img src="IMG_2222.PNG" alt="追星" title="角色繪畫練習">
+            <p>為了演唱會畫的應援，順便當作練習</p>
+        </div>
+
+        <div class="work-item">
+            <h3>作品三</h3>
+            <img src="tree.PNG" alt="背景練習" title="背景練習">
+            <p>背景的上色練習</p>
+        </div>
+
+        <div class="work-item">
+            <h3>作品四</h3>
+            <img src="IMG_2375.PNG" alt="灰階練習" title="灰階練習">
+            <p>灰階跟光影練習</p>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
